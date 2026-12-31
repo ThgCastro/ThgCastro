@@ -5,7 +5,6 @@
 ![Java](https://img.shields.io/badge/JAVA-323330?style=for-the-badge&logo=openjdk&logoColor=black&color=white)
 ![Spring](https://img.shields.io/badge/SPRING-323330?style=for-the-badge&logo=spring&logoColor=green&color=white)
 ![Postgre](https://img.shields.io/badge/POSTGRESQL-323330?style=for-the-badge&logo=postgresql&logoColor=blue&color=white)
-![Mongo](https://img.shields.io/badge/MongoDB-323330?style=for-the-badge&logo=mongodb&logoColor=green&color=white)
 ![Docker](https://img.shields.io/badge/docker-323330?style=for-the-badge&logo=docker&logoColor=blue&color=white)
 
 ![Angular](https://img.shields.io/badge/angular-323330?style=for-the-badge&logo=angular&logoColor=red&color=black)
@@ -13,7 +12,7 @@
 ![Typescript](https://img.shields.io/badge/typescript-323330?style=for-the-badge&logo=typescript&logoColor=blue&color=black)
 ![Node](https://img.shields.io/badge/NODE.JS-323330?style=for-the-badge&logo=nodedotjs&logoColor=green&color=black)
 ![HTLM](https://img.shields.io/badge/html-e22?style=for-the-badge&logo=html5&logoColor=orange&color=black)
-![SCSS](https://img.shields.io/badge/SCSS-e22?style=for-the-badge&logo=sass&logoColor=pink&color=black)
+![CSS](https://img.shields.io/badge/SCSS-e22?style=for-the-badge&logo=css&logoColor=purple&color=black)
 
 ![Linux](https://img.shields.io/badge/LINUX-black?style=for-the-badge&logo=linux&logoColor=black&color=white)
 
