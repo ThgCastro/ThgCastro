@@ -12,7 +12,7 @@
 ![Typescript](https://img.shields.io/badge/typescript-323330?style=for-the-badge&logo=typescript&logoColor=blue&color=black)
 ![Node](https://img.shields.io/badge/NODE.JS-323330?style=for-the-badge&logo=nodedotjs&logoColor=green&color=black)
 ![HTLM](https://img.shields.io/badge/html-e22?style=for-the-badge&logo=html5&logoColor=orange&color=black)
-![CSS](https://img.shields.io/badge/SCSS-e22?style=for-the-badge&logo=css&logoColor=purple&color=black)
+![CSS](https://img.shields.io/badge/CSS-e22?style=for-the-badge&logo=css&logoColor=purple&color=black)
 
 ![Linux](https://img.shields.io/badge/LINUX-black?style=for-the-badge&logo=linux&logoColor=black&color=white)
 
