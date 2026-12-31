@@ -1,4 +1,4 @@
-# <div align="center">Olá! Eu sou o Thiago 👋 | [![LinkedIn](https://img.shields.io/badge/linkedin-323330?style=for-the-badge&logo=linkedin&color=blue)](https://www.linkedin.com/in/thgcastro)</div>
+# <div align="center">Olá! Eu sou o Thiago 👋 | [![LinkedIn](https://img.shields.io/badge/linkedin-323330?style=for-the-badge&logo=linkedin&color=blue)](https://www.linkedin.com/in/thgcastro) <a href = "mailto:nascimentocastro989@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=red" target="_blank"></a></div>
 
 ### Tecnologias Mais Utilizadas 🛠
 
